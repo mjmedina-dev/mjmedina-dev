@@ -3,8 +3,8 @@
 
   <br /><br />
 
-  <a href="mailto:mjustine.medina.official@gmail.com">
-    <img src="https://img.shields.io/badge/Email-mjustine.medina.official%40gmail.com-1F2937?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
+  <a href="mailto:mjmedina.dev@gmail.com">
+    <img src="https://img.shields.io/badge/Email-mjmedina.dev%40gmail.com-1F2937?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
   </a>
   <img src="https://img.shields.io/badge/Location-Manila%2C%20Philippines-1F2937?style=flat-square&logo=googlemaps&logoColor=white" alt="Location" />
   <a href="https://github.com/mjmedina-dev?tab=repositories">
@@ -25,56 +25,23 @@ I am a **Mobile and Full-Stack Software Developer** based in the Philippines, fo
 
 ---
 
+### Technical Stack
+
+<p>
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=kotlin,androidstudio,flutter,dart,ts,js,react,vite,tailwind,html,css,py,fastapi,java,php,sqlite,mysql,firebase,aws,git,github,gradle,vercel,cloudflare&perline=12" alt="Technical Stack" />
+  </a>
+</p>
+
+---
+
 ### Selected Projects
 
 | Project | Description | Tech Stack |
 | :--- | :--- | :--- |
-| **Barya (₱)** *(Android)* | Fast, minimalist, 100% offline personal finance, budget, and two-way debt tracker engineered for 90Hz/120Hz+ displays (~2 MB R8-minified APK, zero permissions). | `Kotlin` `Jetpack Compose` `Material 3` `SQLite WAL` |
+| [**Barya (₱)**](https://github.com/mjmedina-dev/barya) *(Android)* | Fast, minimalist, 100% offline personal finance, budget, and two-way debt tracker engineered for 90Hz/120Hz+ displays (~2 MB R8-minified APK, zero permissions). | `Kotlin` `Jetpack Compose` `Material 3` `SQLite WAL` |
 | [**Doc2Study**](https://github.com/mjmedina-dev/Doc2Study) *(Web)* | Zero-server, browser-native study kit generator that converts PDF, DOCX, PPTX, and TXT reviewers into structured lesson notes, cheat sheets, flashcards, and mock exams. | `JavaScript` `Vite` `Web Workers` `HTML5` `CSS3` |
 | [**AWS SBG — Adamson University**](https://github.com/mjmedina-dev/AWS-SBG-Adamson-University) | Official community web portal for the AWS Student Builders Group at Adamson University featuring events, officer profiles, membership flows, and Google Apps Script automation. | `HTML5` `CSS3` `JavaScript` `Google Apps Script` |
-
----
-
-### Technical Stack
-
-**Mobile Development**
-
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
-![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white)
-![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=black)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
-
-**Frontend & Web**
-
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-
-**Backend & Databases**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Microsoft SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-DD2C00?style=flat-square&logo=firebase&logoColor=white)
-
-**Cloud & Developer Tools**
-
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Gradle](https://img.shields.io/badge/Gradle-02303A?style=flat-square&logo=gradle&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
 
 ---
 
@@ -82,5 +49,6 @@ I am a **Mobile and Full-Stack Software Developer** based in the Philippines, fo
 
 Open to software engineering internships, mobile/full-stack collaborations, and technical discussions.
 
-- **Email:** [mjustine.medina.official@gmail.com](mailto:mjustine.medina.official@gmail.com)
+- **Email:** [mjmedina.dev@gmail.com](mailto:mjmedina.dev@gmail.com)
+- **LinkedIn:** [linkedin.com/in/mj-medina](https://www.linkedin.com/in/mj-medina/)
 - **GitHub:** [@mjmedina-dev](https://github.com/mjmedina-dev)
