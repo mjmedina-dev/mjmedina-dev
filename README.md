@@ -7,7 +7,7 @@
     <img src="https://img.shields.io/badge/Email-mjustine.medina.official%40gmail.com-1F2937?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
   </a>
   <img src="https://img.shields.io/badge/Location-Manila%2C%20Philippines-1F2937?style=flat-square&logo=googlemaps&logoColor=white" alt="Location" />
-  <a href="https://github.com/mjmedinaofficial?tab=repositories">
+  <a href="https://github.com/mjmedina-dev?tab=repositories">
     <img src="https://img.shields.io/badge/Focus-Android%20%C2%B7%20Full--Stack%20%C2%B7%20Cloud-7F52FF?style=flat-square" alt="Focus" />
   </a>
 </div>
@@ -30,8 +30,8 @@ I am a **Mobile and Full-Stack Software Developer** based in the Philippines, fo
 | Project | Description | Tech Stack |
 | :--- | :--- | :--- |
 | **Barya (₱)** *(Android)* | Fast, minimalist, 100% offline personal finance, budget, and two-way debt tracker engineered for 90Hz/120Hz+ displays (~2 MB R8-minified APK, zero permissions). | `Kotlin` `Jetpack Compose` `Material 3` `SQLite WAL` |
-| [**Doc2Study**](https://github.com/mjmedinaofficial/Doc2Study) *(Web)* | Zero-server, browser-native study kit generator that converts PDF, DOCX, PPTX, and TXT reviewers into structured lesson notes, cheat sheets, flashcards, and mock exams. | `JavaScript` `Vite` `Web Workers` `HTML5` `CSS3` |
-| [**AWS SBG — Adamson University**](https://github.com/mjmedinaofficial/AWS-SBG-Adamson-University) | Official community web portal for the AWS Student Builders Group at Adamson University featuring events, officer profiles, membership flows, and Google Apps Script automation. | `HTML5` `CSS3` `JavaScript` `Google Apps Script` |
+| [**Doc2Study**](https://github.com/mjmedina-dev/Doc2Study) *(Web)* | Zero-server, browser-native study kit generator that converts PDF, DOCX, PPTX, and TXT reviewers into structured lesson notes, cheat sheets, flashcards, and mock exams. | `JavaScript` `Vite` `Web Workers` `HTML5` `CSS3` |
+| [**AWS SBG — Adamson University**](https://github.com/mjmedina-dev/AWS-SBG-Adamson-University) | Official community web portal for the AWS Student Builders Group at Adamson University featuring events, officer profiles, membership flows, and Google Apps Script automation. | `HTML5` `CSS3` `JavaScript` `Google Apps Script` |
 
 ---
 
@@ -83,4 +83,4 @@ I am a **Mobile and Full-Stack Software Developer** based in the Philippines, fo
 Open to software engineering internships, mobile/full-stack collaborations, and technical discussions.
 
 - **Email:** [mjustine.medina.official@gmail.com](mailto:mjustine.medina.official@gmail.com)
-- **GitHub:** [@mjmedinaofficial](https://github.com/mjmedinaofficial)
+- **GitHub:** [@mjmedina-dev](https://github.com/mjmedina-dev)
