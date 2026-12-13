@@ -34,7 +34,7 @@ I am a **Mobile and Full-Stack Software Developer** based in the Philippines, fo
 | Project | Description | Tech Stack |
 | :--- | :--- | :--- |
 | **Barya (₱)** *(Android)* | Fast, minimalist, 100% offline personal finance, budget, and two-way debt tracker engineered for 90Hz/120Hz+ displays (~2 MB R8-minified APK, zero permissions). | `Kotlin` `Jetpack Compose` `Material 3` `SQLite WAL` |
-| **Doc2Study** *(Web)* | Zero-server, browser-native study kit generator that converts PDF, DOCX, PPTX, and TXT reviewers into structured lesson notes, cheat sheets, flashcards, and mock exams. | `JavaScript` `Vite` `Web Workers` `HTML5` `CSS3` |
+| [**Doc2Study**](https://github.com/mjmedinaofficial/Doc2Study) *(Web)* | Zero-server, browser-native study kit generator that converts PDF, DOCX, PPTX, and TXT reviewers into structured lesson notes, cheat sheets, flashcards, and mock exams. | `JavaScript` `Vite` `Web Workers` `HTML5` `CSS3` |
 | [**AWS SBG — Adamson University**](https://github.com/mjmedinaofficial/AWS-SBG-Adamson-University) | Official community web portal for the AWS Student Builders Group at Adamson University featuring events, officer profiles, membership flows, and Google Apps Script automation. | `HTML5` `CSS3` `JavaScript` `Google Apps Script` |
 
 ---
