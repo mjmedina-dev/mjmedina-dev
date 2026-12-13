@@ -29,22 +29,13 @@ I am a **Mobile and Full-Stack Software Developer** based in the Philippines, fo
 
 ---
 
-### Featured Projects
+### Selected Projects
 
 | Project | Description | Tech Stack |
 | :--- | :--- | :--- |
-| [**Flash-IQ**](https://github.com/mjmedinaofficial/Flash-IQ) | Cross-platform classroom flashcard & study platform (Android + Web). Teachers author and assign decks by subject; students review with offline-first sync. | `Kotlin` `Jetpack Compose` `Room` `React` `TypeScript` `Firebase` |
-| [**LeptoShield**](https://github.com/mjmedinaofficial/LeptoShield) | Post-flood leptospirosis clinical triage, dynamic queue orchestration, and regional epidemiological surveillance with an explainable decision support engine. | `Python` `FastAPI` `SQLModel` `React` `Vite` `Tailwind CSS` |
-| [**Event Management System**](https://github.com/mjmedinaofficial/Adamson-University-Event-Management-System) | University event scheduling, approval workflow, and analytics portal serving students, faculty, and administrators. | `Python` `Streamlit` `Microsoft SQL Server` |
-| [**GCash Negosyo AI**](https://github.com/mjmedinaofficial/gcashnegosyoai) | Mobile-first AI Business CFO prototype for Filipino MSMEs featuring real-time "Safe to Spend" cash-flow analysis and purpose-based reserves. | `JavaScript` `HTML5` `CSS3` `Python` |
-| [**AWS SBG — Adamson University**](https://github.com/mjmedinaofficial/AWS-SBG-Adamson-University) | Official web portal for the AWS Student Builders Group at Adamson University with events, membership flows, and Google Apps Script automation. | `HTML5` `CSS3` `JavaScript` `Google Apps Script` |
-| [**Task Match**](https://github.com/mjmedinaofficial/task_match) | Cross-platform mobile application built with Flutter featuring local state persistence and built-in PDF export/printing. | `Flutter` `Dart` |
-
-#### Selected Private & In-Development Work
-
-- **Barya (₱)** *(Android — Private)* — Minimalist, 100% offline personal finance, budget, and two-way debt tracker engineered for 90Hz/120Hz+ displays using **Kotlin**, **Jetpack Compose**, and **SQLite WAL** (~2 MB R8-minified APK, zero permissions).
-- **Doc2Study** *(Web)* — Zero-server, browser-native study kit generator that converts PDF, DOCX, PPTX, and TXT reviewers into structured notes, cheat sheets, flashcards, and mock exams using **Vite** and multi-threaded **Web Workers**.
-- **Barangay Connect** *(Web)* — Civic community management portal with role-based staff/admin workflows built on **PHP** and **MySQL**.
+| **Barya (₱)** *(Android)* | Fast, minimalist, 100% offline personal finance, budget, and two-way debt tracker engineered for 90Hz/120Hz+ displays (~2 MB R8-minified APK, zero permissions). | `Kotlin` `Jetpack Compose` `Material 3` `SQLite WAL` |
+| **Doc2Study** *(Web)* | Zero-server, browser-native study kit generator that converts PDF, DOCX, PPTX, and TXT reviewers into structured lesson notes, cheat sheets, flashcards, and mock exams. | `JavaScript` `Vite` `Web Workers` `HTML5` `CSS3` |
+| [**AWS SBG — Adamson University**](https://github.com/mjmedinaofficial/AWS-SBG-Adamson-University) | Official community web portal for the AWS Student Builders Group at Adamson University featuring events, officer profiles, membership flows, and Google Apps Script automation. | `HTML5` `CSS3` `JavaScript` `Google Apps Script` |
 
 ---
 
